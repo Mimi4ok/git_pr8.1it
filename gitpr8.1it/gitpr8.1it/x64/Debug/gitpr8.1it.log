@@ -1,0 +1,4 @@
+﻿  gitpr8.1it.cpp
+D:\university\pr8.1it\gitpr8.1it\gitpr8.1it.cpp(9,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\university\pr8.1it\gitpr8.1it\gitpr8.1it.cpp(20,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  gitpr8.1it.vcxproj -> D:\university\pr8.1it\gitpr8.1it\x64\Debug\gitpr8.1it.exe
